@@ -13,7 +13,11 @@
 # 使い方
 
 ## はじめに
-### まず、ユーザ登録をしよう
+### まず、友達追加しよう
+
+<a href="https://line.me/R/ti/p/%40yua4797i"><img height="36" border="0" alt="友だち追加" src="https://scdn.line-apps.com/n/line_add_friends/btn/ja.png"></a>
+
+### ユーザ登録をしよう
 
 |**入力方法**|入力例|
 |---|---|
